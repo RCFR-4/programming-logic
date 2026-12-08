@@ -1,4 +1,4 @@
-# Write a program that reads a product's name, original price, and discount percentage, calculates the discount amount and final price, and displays the results.
+# Read a product's name, price and discount percentage, calculate the discount amount and display it along with the product name and final price.
 
 product = input("Enter the product name: ")
 price = float(input("Enter the original price: "))

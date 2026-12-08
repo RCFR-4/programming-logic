@@ -1,4 +1,4 @@
-# Write a program that reads the radius of a circle, calculates its area and circumference, and displays the results.
+# Read a circle's radius and calculate its area and circumference using math.pi and exponentiation.
 
 import math
 

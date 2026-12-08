@@ -1,4 +1,4 @@
-# Write a program that reads a student's name and three grades, calculates the arithmetic average, and displays the student's name and average.
+# Read a student's name and three grades, calculate the arithmetic average and display the name and average.
 
 name = input("Enter the student's name: ")
 n1 = float(input("Enter the first grade: "))
