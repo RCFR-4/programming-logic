@@ -12,5 +12,6 @@ Study and practice essential concepts of programming logic, with this repository
 - `02-conditional-structures`
 - `03-repetition-structures`
 - `04-collections`
-- `05-strings`
-- `06-functions`
+- `05-matrices`
+- `06-strings`
+- `07-functions`
